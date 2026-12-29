@@ -495,8 +495,8 @@ document.addEventListener("DOMContentLoaded", function () {
 				date: "Saturday, 12 December 2026",
 				time: "19:30",
 				basePrice: 45,
-				image: "../images/music.jpg",
-				genreImage: "../images/genre-music.png",
+				image: "../images/music.webp",
+				genreImage: "../images/genre-music.webp",
 				imageAlt: "Crowd enjoying a live music festival"
 			},
 
@@ -509,8 +509,8 @@ document.addEventListener("DOMContentLoaded", function () {
 				date: "Friday, 18 December 2026",
 				time: "20:00",
 				basePrice: 20,
-				image: "../images/comedy.jpg",
-				genreImage: "../images/genre-comedy.png",
+				image: "../images/comedy.webp",
+				genreImage: "../images/genre-comedy.webp",
 				imageAlt: "Microphone on a comedy stage"
 			},
 
@@ -523,8 +523,8 @@ document.addEventListener("DOMContentLoaded", function () {
 				date: "Sunday, 20 December 2026",
 				time: "15:00",
 				basePrice: 65,
-				image: "../images/rugby.jpg",
-				genreImage: "../images/genre-sports.png",
+				image: "../images/rugby.webp",
+				genreImage: "../images/genre-sports.webp",
 				imageAlt: "Players competing in a rugby match"
 			},
 
@@ -537,8 +537,8 @@ document.addEventListener("DOMContentLoaded", function () {
 				date: "Saturday, 9 January 2027",
 				time: "18:30",
 				basePrice: 35,
-				image: "../images/art.jpg",
-				genreImage: "../images/genre-festival.png",
+				image: "../images/art.webp",
+				genreImage: "../images/genre-festival.webp",
 				imageAlt: "Colourful outdoor arts festival"
 			},
 
@@ -551,8 +551,8 @@ document.addEventListener("DOMContentLoaded", function () {
 				date: "Friday, 15 January 2027",
 				time: "19:45",
 				basePrice: 55,
-				image: "../images/theatre.jpg",
-				genreImage: "../images/genre-theatre.png",
+				image: "../images/theatre.webp",
+				genreImage: "../images/genre-theatre.webp",
 				imageAlt: "Theatre stage with red curtains"
 			},
 
@@ -565,8 +565,8 @@ document.addEventListener("DOMContentLoaded", function () {
 				date: "Saturday, 23 January 2027",
 				time: "20:00",
 				basePrice: 15,
-				image: "../images/acoustic.jpg",
-				genreImage: "../images/genre-music.png",
+				image: "../images/acoustic.webp",
+				genreImage: "../images/genre-music.webp",
 				imageAlt: "Musician playing an acoustic guitar"
 			}
 		};
@@ -1146,7 +1146,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						const brandRow = document.createElement("div");
 						brandRow.className = "ticket-brand-row";
 						const logo = document.createElement("img");
-						logo.src = "../images/logo.png";
+						logo.src = "../images/logo.webp";
 						logo.alt = "EventSphere ticketing platform logo";
 						logo.className = "ticket-logo";
 						const positionDisplay = document.createElement("span");
