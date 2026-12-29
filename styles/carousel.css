@@ -1,0 +1,260 @@
+/* Home page - featured events carousel */
+
+.slider-link {
+    color: var(--eventsphere-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.slider-link:hover {
+    color: var(--eventsphere-primary-dark);
+    text-decoration: underline;
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--eventsphere-radius);
+    box-shadow: var(--eventsphere-shadow);
+    background: var(--eventsphere-dark);
+}
+
+.slider:focus-visible {
+    outline: 3px solid var(--eventsphere-secondary);
+    outline-offset: 3px;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.slider-item {
+    position: relative;
+    flex: 0 0 100%;
+    height: 460px;
+}
+
+.slider-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* dark fade so the text stays readable on bright photos */
+.slider-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(17, 24, 39, 0.92) 15%,
+        rgba(17, 24, 39, 0.1) 75%
+    );
+}
+
+.slider-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    max-width: 600px;
+    padding: 0 4.5rem 4rem;
+    color: white;
+}
+
+.slider-caption h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.slider-caption p {
+    color: #e5e7eb;
+    margin-bottom: 0.75rem;
+}
+
+.slider-caption .slider-tag {
+    color: #d8b4fe;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.slider-caption .slider-meta {
+    color: white;
+    font-weight: 700;
+}
+
+.slider-caption .btn {
+    background-color: var(--eventsphere-primary);
+    border: none;
+    padding: 0.6rem 1.4rem;
+}
+
+.slider-caption .btn:hover {
+    background-color: var(--eventsphere-primary-dark);
+}
+
+/* Prev / next arrows */
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--eventsphere-dark);
+    font-size: 1.2rem;
+    font-weight: 700;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.slider-btn:hover {
+    background: white;
+}
+
+.slider-prev {
+    left: 16px;
+}
+
+.slider-next {
+    right: 16px;
+}
+
+/* Dots and pause button */
+
+.slider-dots {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    z-index: 2;
+    display: flex;
+    gap: 8px;
+    transform: translateX(-50%);
+}
+
+.slider-dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: width 0.3s, background-color 0.3s;
+}
+
+.slider-dot:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.slider-dot.active {
+    width: 26px;
+    background: var(--eventsphere-secondary);
+}
+
+.slider-pause {
+    position: absolute;
+    right: 16px;
+    bottom: 14px;
+    z-index: 2;
+    padding: 4px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    background: rgba(17, 24, 39, 0.6);
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.slider-pause:hover {
+    background: rgba(17, 24, 39, 0.9);
+}
+
+/* Countdown bar - this also sets how long each slide is shown */
+/* code adapted from https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator */
+
+.slider-progress {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        var(--eventsphere-primary),
+        var(--eventsphere-secondary)
+    );
+    transform-origin: left;
+    animation: slider-countdown 5s linear forwards;
+}
+
+.slider.is-held .slider-progress,
+.slider.is-paused .slider-progress {
+    animation-play-state: paused;
+}
+
+@keyframes slider-countdown {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.slider-btn:focus-visible,
+.slider-dot:focus-visible,
+.slider-pause:focus-visible {
+    outline: 3px solid var(--eventsphere-secondary);
+    outline-offset: 2px;
+}
+
+/* Mobile */
+
+@media (max-width: 767.98px) {
+    .slider-item {
+        height: 440px;
+    }
+
+    .slider-caption {
+        padding: 0 1.25rem 4rem;
+    }
+
+    .slider-caption h2 {
+        font-size: 1.5rem;
+    }
+
+    /* move the arrows up so they don't sit on top of the text */
+    .slider-btn {
+        top: 16px;
+        width: 38px;
+        height: 38px;
+        transform: none;
+    }
+
+    .slider-prev {
+        left: 12px;
+    }
+
+    .slider-next {
+        right: 12px;
+    }
+
+    .slider-dots {
+        left: 1.25rem;
+        transform: none;
+    }
+}

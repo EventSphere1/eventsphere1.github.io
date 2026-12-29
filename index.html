@@ -16,6 +16,9 @@
 
 		<!-- EventSphere CSS -->
 		<link rel="stylesheet" href="styles/style.css">
+
+		<!-- Home carousel CSS -->
+		<link rel="stylesheet" href="styles/carousel.css">
 	</head>
 	<body>
 
@@ -69,45 +72,103 @@
 
 	<!-- =========================================
 		 HOME PAGE CONTENT
-
-		 PLACEHOLDER ONLY
-
-		 Final Home page content will be developed
-		 by the group member responsible for Home.
 	========================================= -->
 
 	<main>
+
+		<!-- Featured events carousel -->
 		<section class="py-5">
 			<div class="container">
-				<div class="placeholder-page text-center py-5 px-4">
 
-					<p class="section-label mb-2">EVENTSPHERE</p>
-					<h1 class="display-5 fw-bold">Home Page</h1>
-
-					<p class="lead text-secondary mx-auto mb-4"
-					   style="max-width: 650px;">
-
-						This area is reserved for the final
-						EventSphere Home page.
-
-					</p>
-
-					<div class="alert alert-light border
-								mx-auto text-start"
-						 style="max-width: 700px;">
-
-						<strong>Group content placeholder</strong>
-
-						<p class="mb-0 mt-2">
-
-							Final hero content, featured events,
-							carousel, images, text and other Home
-							page features will be developed during
-							group integration.
-
-						</p>
+				<div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+					<div>
+						<p class="section-label mb-1">WHAT'S ON</p>
+						<h1 class="h2 fw-bold mb-0">Featured Events</h1>
 					</div>
+					<a href="events/events.html" class="slider-link">View all events →</a>
 				</div>
+
+				<div class="slider" id="featuredSlider" tabindex="0" aria-label="Featured events">
+					<div class="slider-track">
+
+						<div class="slider-item">
+							<img src="images/music.jpg" alt="Crowd enjoying a live music festival">
+							<div class="slider-caption">
+								<p class="slider-tag">Music</p>
+								<h2>Dublin Live Music Festival</h2>
+								<p>Experience an unforgettable evening of live music in the heart of Dublin.</p>
+								<p class="slider-meta">Dublin · €45.00</p>
+								<a href="tickets/tickets.html?event=music" class="btn btn-primary">Book Tickets</a>
+							</div>
+						</div>
+
+						<div class="slider-item">
+							<img src="images/comedy.jpg" alt="Microphone on a comedy stage">
+							<div class="slider-caption">
+								<p class="slider-tag">Comedy</p>
+								<h2>Cork Comedy Night</h2>
+								<p>Enjoy an evening of laughter with talented Irish comedians.</p>
+								<p class="slider-meta">Cork · €20.00</p>
+								<a href="tickets/tickets.html?event=comedy" class="btn btn-primary">Book Tickets</a>
+							</div>
+						</div>
+
+						<div class="slider-item">
+							<img src="images/rugby_2.jpg" alt="Players competing in a rugby match">
+							<div class="slider-caption">
+								<p class="slider-tag">Sports</p>
+								<h2>Dublin Rugby Experience</h2>
+								<p>Experience the excitement and atmosphere of a live rugby match.</p>
+								<p class="slider-meta">Dublin · €65.00</p>
+								<a href="tickets/tickets.html?event=rugby" class="btn btn-primary">Book Tickets</a>
+							</div>
+						</div>
+
+						<div class="slider-item">
+							<img src="images/art.jpg" alt="Colourful outdoor arts festival">
+							<div class="slider-caption">
+								<p class="slider-tag">Festival</p>
+								<h2>Galway Arts Festival</h2>
+								<p>Discover a celebration of art, culture and live performances in Galway.</p>
+								<p class="slider-meta">Galway · €35.00</p>
+								<a href="tickets/tickets.html?event=festival" class="btn btn-primary">Book Tickets</a>
+							</div>
+						</div>
+
+						<div class="slider-item">
+							<img src="images/theatre.jpg" alt="Theatre stage with red curtains">
+							<div class="slider-caption">
+								<p class="slider-tag">Theatre</p>
+								<h2>Dublin Theatre Night</h2>
+								<p>Enjoy an evening of exceptional theatre and captivating live performances.</p>
+								<p class="slider-meta">Dublin · €55.00</p>
+								<a href="tickets/tickets.html?event=theatre" class="btn btn-primary">Book Tickets</a>
+							</div>
+						</div>
+
+						<div class="slider-item">
+							<img src="images/acoustic.jpg" alt="Musician playing an acoustic guitar">
+							<div class="slider-caption">
+								<p class="slider-tag">Music</p>
+								<h2>Limerick Acoustic Sessions</h2>
+								<p>Discover talented local musicians in an intimate acoustic music setting.</p>
+								<p class="slider-meta">Limerick · €15.00</p>
+								<a href="tickets/tickets.html?event=acoustic" class="btn btn-primary">Book Tickets</a>
+							</div>
+						</div>
+
+					</div>
+
+					<button class="slider-btn slider-prev" type="button" aria-label="Previous slide">←</button>
+					<button class="slider-btn slider-next" type="button" aria-label="Next slide">→</button>
+
+					<!-- dots are added by carousel.js -->
+					<div class="slider-dots"></div>
+					<button class="slider-pause" type="button">Pause</button>
+
+					<div class="slider-progress" aria-hidden="true"></div>
+				</div>
+
 			</div>
 		</section>
 	</main>
@@ -435,6 +496,9 @@
 
 	<!-- EVENTSPHERE JAVASCRIPT -->
 	<script src="js/script.js"></script>
+
+	<!-- HOME CAROUSEL JAVASCRIPT -->
+	<script src="js/carousel.js"></script>
 
 	</body>
 </html>
