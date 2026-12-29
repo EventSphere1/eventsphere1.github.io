@@ -1,0 +1,76 @@
+/*
+=============================================
+EventSphere - CA2 Group Project
+Web Design and Client Side Scripting
+
+Events Page CSS
+Developed by: Laura
+
+Functionality:
+- Events hero section
+- Event card styling
+- Event images and buttons
+- Hover effects
+
+Uses the shared EventSphere colour palette
+defined in style.css.
+=============================================
+*/
+
+.events-hero {
+    background: linear-gradient(
+        135deg,
+        var(--eventsphere-dark),
+        #2c2057
+    );
+    color: white;
+}
+
+.events-hero .section-label {
+    color: #d8b4fe;
+    letter-spacing: 2px;
+}
+
+.events-hero .lead {
+    color: #d1d5db;
+}
+
+/* Event Card Styling */
+
+.event-item .card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--eventsphere-shadow);
+    transition: transform 0.3s ease;
+}
+
+.event-item .card:hover {
+    transform: translateY(-5px);
+}
+
+.event-item .card-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.event-item .card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.event-item .btn-primary {
+    background-color: var(--eventsphere-primary);
+    border: none;
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Event Card Images */
+
+.event-item .card-img-top {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
